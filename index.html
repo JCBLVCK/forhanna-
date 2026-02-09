@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html>
+<head>
+                <style>.lw { font-size: 60px; font-family: Arial, Helvetica, sans-serif; }</style>
+            <style id="custom-cursor" type="text/css">body button, body [type='button'], body input[type='reset'], body input[type='submit'], body [role="button"], ::-webkit-search-cancel-button, ::-webkit-search-decoration, ::-webkit-scrollbar-button, ::-webkit-file-upload-button, [role^=button], .cc_pointer, [type="search"]::-webkit-search-cancel-button, a, select, [type="search"]::-webkit-search-decoration, .paper-button, .ytp-progress-bar-container, input[type=submit], :link, :visited, a > *, img,  ::-webkit-scrollbar-button, .ogdlpmhglpejoiomcodnpjnfgcpmgale_pointer, ::-webkit-file-upload-button, .ytp-volume-panel, #myogdlpmhglpejoiomcodnpjnfgcpmgale .icon, body .custom-cursor-on-hover {cursor: url("data:image/png;base64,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") 4 3, pointer !important;} html,body,body select,body .custom-cursor-default-hover {cursor: url("data:image/png;base64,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") 2 3, auto !important;}</style></head>
+            <body class="">
+                
+
+
+<title>HTML, CSS and JavaScript demo</title>
+
+
+<!-- Start your code here -->
+
+<!-- End your code here -->
+
+
+
+
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>交接表｜國際事務處 綜合業務組</title>
+
+  <style>
+    :root{
+      --bg:#fbf7ef;
+      --bg2:#fffdf7;
+      --text:#1f2937;
+      --muted:#6b7280;
+      --line:rgba(31,41,55,.14);
+
+      --accent:#f59e0b;
+      --accent2:#ec4899;
+      --good:#10b981;
+      --warn:#f59e0b;
+      --danger:#ef4444;
+
+      --editOutline: rgba(245,158,11,.55);
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+                   "Microsoft JhengHei","Noto Sans TC", Arial, sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(1000px 520px at 12% 12%, rgba(245,158,11,.18), transparent 60%),
+        radial-gradient(980px 520px at 88% 4%, rgba(236,72,153,.14), transparent 55%),
+        radial-gradient(760px 480px at 58% 92%, rgba(16,185,129,.10), transparent 55%),
+        linear-gradient(180deg, var(--bg2), var(--bg));
+    }
+
+    .wrap{
+      width:min(1100px, 92vw);
+      margin:32px auto 72px;
+      display:grid;
+      grid-template-columns: 280px 1fr;
+      gap:18px;
+    }
+    @media (max-width: 920px){ .wrap{grid-template-columns: 1fr} }
+
+    .side{
+      position:sticky;
+      top:18px;
+      align-self:start;
+      padding:18px;
+      border:1px solid var(--line);
+      background:linear-gradient(180deg, rgba(255,255,255,.90), rgba(255,255,255,.70));
+      border-radius:16px;
+      box-shadow: 0 10px 30px rgba(31,41,55,.08);
+    }
+    @media (max-width: 920px){ .side{position:relative; top:auto} }
+
+    .brand{display:flex; gap:10px; align-items:center; margin-bottom:14px;}
+    .dot{
+      width:12px;height:12px;border-radius:999px;
+      background:conic-gradient(from 180deg, var(--accent), var(--accent2), var(--good), var(--accent));
+      box-shadow: 0 0 0 6px rgba(245,158,11,.12);
+    }
+    .brand h1{font-size:14px; margin:0; letter-spacing:.5px;}
+    .brand p{margin:2px 0 0; font-size:12px; color:var(--muted);}
+
+    .nav{display:flex; flex-direction:column; gap:8px; margin-top:12px;}
+    .nav a{
+      text-decoration:none; color:var(--text); font-size:13px;
+      padding:10px 10px; border-radius:12px;
+      border:1px solid transparent; background:transparent;
+      transition:.2s ease; display:flex; justify-content:space-between; gap:10px;
+    }
+    .nav a:hover{
+      background:rgba(245,158,11,.10);
+      border-color:rgba(245,158,11,.25);
+      transform: translateY(-1px);
+    }
+    .badge{
+      font-size:11px; padding:2px 8px; border-radius:999px;
+      background:rgba(245,158,11,.14);
+      border:1px solid rgba(245,158,11,.28);
+      color:#7c2d12; white-space:nowrap;
+    }
+
+    .btnrow{display:flex; gap:8px; margin-top:14px; flex-wrap:wrap}
+    .btn{
+      flex:1; cursor:pointer;
+      border:1px solid var(--line);
+      background:rgba(255,255,255,.75);
+      color:var(--text);
+      padding:10px 10px;
+      border-radius:12px;
+      font-size:12px;
+      transition:.2s ease;
+      min-width: 120px;
+    }
+    .btn:hover{
+      background:rgba(245,158,11,.12);
+      border-color:rgba(245,158,11,.28);
+      transform: translateY(-1px);
+    }
+
+    .hint{
+      margin-top:12px; font-size:12px; color:var(--muted); line-height:1.6;
+      border-top:1px dashed rgba(31,41,55,.18); padding-top:12px;
+    }
+
+    .main{display:flex; flex-direction:column; gap:14px}
+
+    .hero{
+      padding:18px 18px 16px;
+      border:1px solid var(--line);
+      background:linear-gradient(180deg, rgba(255,255,255,.92), rgba(255,255,255,.70));
+      border-radius:18px;
+      overflow:hidden;
+      position:relative;
+      box-shadow: 0 10px 34px rgba(31,41,55,.08);
+    }
+    .hero:before{
+      content:"";
+      position:absolute; inset:-70px -90px auto auto;
+      width:260px; height:260px; border-radius:999px;
+      background: radial-gradient(circle at 30% 30%, rgba(245,158,11,.25), transparent 60%);
+      filter: blur(2px);
+    }
+    .hero h2{margin:0; font-size:22px; letter-spacing:.5px;}
+    .hero .sub{margin:6px 0 0; color:var(--muted); font-size:13px; line-height:1.5;}
+
+    .grid{
+      margin-top:14px;
+      display:grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap:10px;
+    }
+    @media (max-width: 620px){ .grid{grid-template-columns: 1fr} }
+
+    .info{
+      background:rgba(255,255,255,.75);
+      border:1px solid var(--line);
+      border-radius:14px;
+      padding:12px 12px;
+    }
+    .k{
+      font-size:11px;
+      color:var(--muted);
+      margin-bottom:6px;
+      letter-spacing:.4px;
+      text-transform:uppercase;
+    }
+    .v{
+      font-size:14px;
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+      align-items:center;
+    }
+    .pill{
+      display:inline-flex; align-items:center; gap:6px;
+      font-size:12px; padding:6px 10px; border-radius:999px;
+      border:1px solid rgba(31,41,55,.14);
+      background:rgba(251,247,239,.85);
+      color:var(--text);
+    }
+    .pill b{font-weight:800}
+    .pill .tag{
+      font-size:11px; padding:2px 8px; border-radius:999px;
+      border:1px solid rgba(16,185,129,.30);
+      background:rgba(16,185,129,.12);
+      color:#065f46;
+    }
+
+    section.card{
+      padding:16px 16px;
+      border:1px solid var(--line);
+      background:linear-gradient(180deg, rgba(255,255,255,.92), rgba(255,255,255,.70));
+      border-radius:18px;
+      box-shadow: 0 10px 34px rgba(31,41,55,.07);
+    }
+    .sec-title{
+      display:flex; align-items:flex-start; justify-content:space-between; gap:10px;
+      margin-bottom:10px;
+    }
+    .sec-title h3{
+      margin:0; font-size:15px; letter-spacing:.3px;
+      display:flex; gap:10px; align-items:center;
+    }
+    .bar{
+      width:10px; height:10px; border-radius:4px;
+      background:linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow: 0 0 0 6px rgba(245,158,11,.12);
+      margin-top:2px;
+    }
+    .sec-title .meta{color:var(--muted); font-size:12px; margin-top:2px; white-space:nowrap;}
+    .text{color:var(--text); font-size:13px; line-height:1.7;}
+    .text ol{margin:8px 0 0 18px}
+    .text li{margin:6px 0}
+    .muted{color:var(--muted)}
+
+    .table-wrap{
+      margin-top:12px;
+      border:1px solid var(--line);
+      border-radius:14px;
+      overflow:auto;
+      background:rgba(255,255,255,.65);
+    }
+    table{
+      width:100%;
+      min-width:760px;
+      border-collapse:separate;
+      border-spacing:0;
+      font-size:13px;
+    }
+    thead th{
+      position:sticky; top:0;
+      background:rgba(245,158,11,.16);
+      color:#7c2d12;
+      text-align:left;
+      padding:12px 12px;
+      border-bottom:1px solid rgba(31,41,55,.12);
+      font-size:12px;
+      letter-spacing:.3px;
+      text-transform:uppercase;
+      z-index: 1;
+    }
+    tbody td{
+      padding:12px 12px;
+      border-bottom:1px solid rgba(31,41,55,.08);
+      vertical-align:top;
+      color:var(--text);
+      background:rgba(255,255,255,.70);
+    }
+    tbody tr:nth-child(even) td{background:rgba(251,247,239,.75);}
+
+    .chip{
+      display:inline-flex; gap:6px; align-items:center;
+      font-size:12px; padding:6px 10px; border-radius:999px;
+      border:1px solid rgba(31,41,55,.14);
+      background:rgba(255,255,255,.75);
+      margin:2px 6px 2px 0;
+      white-space:nowrap;
+    }
+    .dotmini{width:8px;height:8px;border-radius:999px;background:var(--warn); box-shadow:0 0 0 4px rgba(245,158,11,.14);}
+    .dotok{background:var(--good); box-shadow:0 0 0 4px rgba(16,185,129,.14);}
+    .dotdanger{background:var(--danger); box-shadow:0 0 0 4px rgba(239,68,68,.14);}
+
+    .cal-grid{
+      margin-top:10px;
+      display:grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap:10px;
+    }
+    @media (max-width: 900px){ .cal-grid{grid-template-columns: 1fr} }
+    .mini{
+      border:1px solid var(--line);
+      background:rgba(255,255,255,.75);
+      border-radius:14px;
+      padding:12px;
+    }
+    .mini h4{
+      margin:0 0 8px 0;
+      font-size:13px;
+      letter-spacing:.2px;
+      color:#92400e;
+    }
+    .mini ul{margin:0; padding-left:18px}
+    .mini li{margin:6px 0; color:var(--muted); font-size:12.5px; line-height:1.55}
+    .mini b{color:var(--text); font-weight:800}
+
+    body.is-editing #editableRoot{
+      outline: 2px dashed var(--editOutline);
+      outline-offset: 10px;
+      border-radius: 12px;
+    }
+
+    @media print{
+      body{background:#fff}
+      .wrap{grid-template-columns:1fr; width:100%; margin:0}
+      .side{display:none}
+      .hero, section.card{box-shadow:none}
+      thead th{position:static}
+      body.is-editing #editableRoot{outline:none}
+    }
+  </style>
+
+
+
+
+<div id="editableRoot" contenteditable="false" spellcheck="false">
+  <div class="wrap">
+
+    <aside class="side">
+      <div class="brand">
+        <div class="dot"></div>
+        <div>
+          <h1>交接總覽</h1>
+          <p>招生流程｜系統帳密｜行事曆</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#overview">基本資訊 <span class="badge">01</span></a>
+        <a href="#process">僑生/港澳流程 <span class="badge">02</span></a>
+        <a href="#links">系統與帳密 <span class="badge">03</span></a>
+        <a href="#calendar">行事曆與例行 <span class="badge">04</span></a>
+      </nav>
+
+      <div class="btnrow">
+        <button class="btn" id="printBtn">列印</button>
+        <button class="btn" id="copyBtn">複製本頁連結</button>
+      </div>
+
+      <div class="btnrow">
+        <button class="btn" id="editBtn">開啟編輯模式</button>
+        <button class="btn" id="clearBtn">清除本機修改</button>
+      </div>
+
+      <div class="hint">
+        編輯模式：整頁可直接改字（只存本機瀏覽器，不會改 GitHub 原始碼）。
+      </div>
+    </aside>
+
+    <main class="main">
+
+      <header class="hero" id="overview">
+        <h2>交接表</h2>
+        <p class="sub">部門：<b>國際事務處 綜合業務組</b>｜交接日期：<b>2026/02/09（週一）</b>｜離職日期：<b>2026/02/11（週三）</b></p>
+
+        <div class="grid">
+          <div class="info">
+            <div class="k">交接人 / 承接人</div>
+            <div class="v">
+              <span class="pill"><b>交接人</b>：陳奕潔</span>
+              <span class="pill"><b>承接人</b>：連珮君</span>
+            </div>
+          </div>
+          <div class="info">
+            <div class="k">文件資訊</div>
+            <div class="v">
+              <span class="pill"><span class="tag">v1.0</span> 可更新</span>
+              <span class="pill"><b>離職</b>：2026/02/11</span>
+              <span class="pill"><b>交接</b>：2026/02/09</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="card" id="process">
+        <div class="sec-title">
+          <h3><span class="bar"></span>二、大學校院單獨招收僑生流程（港澳生亦同）</h3>
+          <div class="meta">02</div>
+        </div>
+        <div class="text">
+          <ol>
+            <li><b>教育部核定簡章</b></li>
+            <li><b>受理報名</b>－申請人繳交僑居國身分、學歷文件及華裔證明等文件</li>
+            <li><b>學歷審查</b>－學歷由單招校方審查</li>
+            <li><b>僑生資格審查</b>－單招學校函請僑委會審查</li>
+            <li><b>僑委會函復僑生資格審查結果</b>－僑委會檢附符合資格名冊，函復單招學校</li>
+            <li><b>學校函報錄取名冊</b>－單招學校綜審身分、學歷後核錄並通報僑委會</li>
+            <li><b>學校核發錄取通知</b>－招生放榜時僅限於每年 2/28 前或 8/1 後</li>
+          </ol>
+          <div class="muted" style="margin-top:8px;">備註：港澳生亦需依相同邏輯跑流程（依主管機關規定與校內作業程序辦理）。</div>
+        </div>
+      </section>
+
+      <section class="card" id="links">
+        <div class="sec-title">
+          <h3><span class="bar"></span>系統與重要連結（含帳密）</h3>
+          <div class="meta">03</div>
+        </div>
+
+        <div class="text muted" style="margin-bottom:8px;">
+          說明：帳密請依校內資安規範管理（本頁提供交接使用）。
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:30%;">系統名稱</th>
+                <th style="width:38%;">用途/帳密</th>
+                <th style="width:32%;">連結</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><b>SIT 網站</b></td>
+                <td>帳號：sit.tpcu<br>密碼：Tpcu@5900</td>
+                <td><a href="https://sitdatabase.moe.gov.tw/sitweb/" target="_blank" rel="noopener">https://sitdatabase.moe.gov.tw/sitweb/</a></td>
+              </tr>
+
+              <tr>
+                <td><b>海外聯合招生委員會 僑生及港澳生招生名額查詢系統</b></td>
+                <td>查詢各校僑生／港澳生招生名額</td>
+                <td><a href="https://student.overseas.ncnu.edu.tw/quota/index.html?school=B8&amp;group=all&amp;keyword=&amp;first-group=true&amp;second-group=true&amp;third-group=true&amp;myanmar=false&amp;eng-taught=false&amp;school5=false&amp;key-industry=false" target="_blank" rel="noopener">名額查詢連結</a></td>
+              </tr>
+
+              <tr>
+                <td><b>陸聯會委員學校系統</b></td>
+                <td>學校英文簡稱：tpcu<br>使用者代碼：htwang<br>密碼：tpcu@5900</td>
+                <td><a href="https://webap.rusen.stust.edu.tw/RusenUniv/Login.aspx" target="_blank" rel="noopener">https://webap.rusen.stust.edu.tw/RusenUniv/Login.aspx</a></td>
+              </tr>
+
+              <tr>
+                <td><b>海聯會系統</b></td>
+                <td>帳號：tpcuB8<br>密碼：tpcuB8@@</td>
+                <td><a href="https://cmn-hant.overseas.ncnu.edu.tw/committee-school-area/" target="_blank" rel="noopener">https://cmn-hant.overseas.ncnu.edu.tw/committee-school-area/</a></td>
+              </tr>
+
+              <tr>
+                <td><b>僑委會僑生獎學金／健保減免系統</b></td>
+                <td>帳號：HIA355C1<br>密碼：TPCu@5900<br><span class="muted">健保維護 密碼：Tpcu.5900</span></td>
+                <td><a href="https://ocsap.ocac.gov.tw/new/L/L100?ReturnUrl=%2Fnew" target="_blank" rel="noopener">僑委會系統連結</a></td>
+              </tr>
+
+              <tr>
+                <td><b>健保系統（NHI）</b></td>
+                <td class="muted">（依校內憑證/卡片登入；若另有帳密請補上）</td>
+                <td><a href="https://eservice.nhi.gov.tw/nhiweb1/system/mLoginCa.aspx" target="_blank" rel="noopener">https://eservice.nhi.gov.tw/nhiweb1/system/mLoginCa.aspx</a></td>
+              </tr>
+
+              <tr>
+                <td><b>外交部臺灣獎學金系統</b></td>
+                <td>帳號：S107111200<br>密碼：Qq59005901!</td>
+                <td><a href="https://taiwanscholarship.moe.gov.tw/tsp/tsp/000LoGin.aspx" target="_blank" rel="noopener">https://taiwanscholarship.moe.gov.tw/</a></td>
+              </tr>
+
+              <tr>
+                <td><b>外國學生查核報告上傳平台</b></td>
+                <td>帳號：tpcu5906<br>密碼：tpcu5906tpcu</td>
+                <td><a href="https://moefsrepupo.pu.edu.tw/Login" target="_blank" rel="noopener">https://moefsrepupo.pu.edu.tw/Login</a></td>
+              </tr>
+
+              <tr>
+                <td><b>大學招收港澳生及僑生身分查核通報</b></td>
+                <td>帳號：q5900<br>密碼：q5901</td>
+                <td><a href="https://resident.ncnu.edu.tw/fn2019" target="_blank" rel="noopener">https://resident.ncnu.edu.tw/fn2019</a></td>
+              </tr>
+
+              <tr>
+                <td><b>IG（Instagram）</b></td>
+                <td>郵件：q5900@tpcu.edu.tw<br>密碼：Tpcu5900@@</td>
+                <td><a href="https://www.instagram.com/" target="_blank" rel="noopener">https://www.instagram.com/</a></td>
+              </tr>
+
+              <tr>
+                <td><b>TPCU 境外生手冊（Notion）</b></td>
+                <td>校內境外生流程、說明與注意事項彙整</td>
+                <td><a href="https://sage-group-a3f.notion.site/TPCU-S-TAY-SINH-VI-N-QU-C-T-1676bfa646c28034bbbcebe6fb66c410?pvs=143" target="_blank" rel="noopener">Notion 手冊</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card" id="calendar">
+        <div class="sec-title">
+          <h3><span class="bar"></span>三、行事曆（含每月/每學期必做）</h3>
+          <div class="meta">04</div>
+        </div>
+
+        <div class="text muted" style="margin-top:2px;">
+          說明：自動按日期排序並顯示「星期」與「剩餘天數」。（時區：Asia/Taipei）｜範圍：2026/02/01 ～ 2026/06/30
+        </div>
+
+        <div class="cal-grid" id="calSummary"><div class="mini">
+        <h4>2026 年 2 月（4 項）</h4>
+        <ul><li><b>2026/02/05（週四）</b>：每月給丁家苗：外交部臺灣獎學金（至 2026/06）</li><li><b>2026/02/16（週一）</b>：向系所索取訪視資料</li><li><b>2026/02/20（週五）</b>：每月 20 號印健保收據</li><li><b>2026/02/23（週一）</b>：檢查測試 2026 年秋季班單獨招收外國學生／僑生及港澳學生的招生系統</li></ul>
+      </div><div class="mini">
+        <h4>2026 年 3 月（7 項）</h4>
+        <ul><li><b>2026/03/05（週四）</b>：每月給丁家苗：外交部臺灣獎學金（至 2026/06）</li><li><b>2026/03/06（週五）</b>：回覆審查結果：115 學年度「個人申請」報名學生之備審資料</li><li><b>2026/03/12（週四）</b>：送出：115 學年度大學校院招收大陸地區人民來臺就學招生計畫申請</li><li><b>2026/03/15（週日）</b>：回復：116 學年度四年制產學合作學士班申請開辦或續辦事</li><li><b>2026/03/15（週日）</b>：送出：114-2 研究所僑生（含港澳）人數確認後申請「優秀僑生獎學金補助」</li><li><b>2026/03/20（週五）</b>：每月 20 號印健保收據</li><li><b>2026/03/20（週五）</b>：送出：114-2 僑生學業輔導實施計畫（函送教育部）</li></ul>
+      </div><div class="mini">
+        <h4>2026 年 4 月（3 項）</h4>
+        <ul><li><b>2026/04/05（週日）</b>：每月給丁家苗：外交部臺灣獎學金（至 2026/06）</li><li><b>2026/04/20（週一）</b>：每月 20 號印健保收據</li><li><b>2026/04/30（週四）</b>：送出：114 學年度第 2 學期清寒僑生助學金</li></ul>
+      </div><div class="mini">
+        <h4>2026 年 5 月（2 項）</h4>
+        <ul><li><b>2026/05/05（週二）</b>：每月給丁家苗：外交部臺灣獎學金（至 2026/06）</li><li><b>2026/05/20（週三）</b>：每月 20 號印健保收據</li></ul>
+      </div><div class="mini">
+        <h4>2026 年 6 月（5 項）</h4>
+        <ul><li><b>2026/06/05（週五）</b>：每月給丁家苗：外交部臺灣獎學金（至 2026/06）</li><li><b>2026/06/15（週一）</b>：送出：115 年上半年（1–6 月）四年制產學合作學士班在學僑生工讀金及學習扶助金</li><li><b>2026/06/15（週一）</b>：送出：115 年上半年（1–6 月）大專校院在學僑生工讀金及學習扶助金（含產攜、臺師大僑先部、華僑高中）</li><li><b>2026/06/20（週六）</b>：每月 20 號印健保收據</li><li><b>2026/06/30（週二）</b>：健保退費：彙整申請學生並上簽呈辦理退費</li></ul>
+      </div></div>
+
+        <div class="table-wrap" aria-label="行事曆表格">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:16%;">日期（含星期）</th>
+                <th style="width:52%;">事項</th>
+                <th style="width:18%;">類型</th>
+                <th style="width:14%;">狀態/備註</th>
+              </tr>
+            </thead>
+            <tbody id="calBody"><tr>
+        <td><b>2026/02/05（週四）</b><div class="muted" style="margin-top:6px">已過期 4 天</div></td>
+        <td>每月給丁家苗：外交部臺灣獎學金（至 2026/06）<div class="muted" style="margin-top:6px">如有固定請款/核銷日請將 day 改成實際日期</div></td>
+        <td><span class="chip"><span class="dotdanger"></span>獎學金（每月）</span></td>
+        <td class="muted">請確認是否仍需補送/備查</td>
+      </tr><tr>
+        <td><b>2026/02/16（週一）</b><div class="muted" style="margin-top:6px">剩 7 天</div></td>
+        <td>向系所索取訪視資料<div class="muted" style="margin-top:6px">每學期必做：請與各系所窗口確認提供格式/期限</div></td>
+        <td><span class="chip"><span class="dotmini"></span>每學期必做</span></td>
+        <td class="muted">依期程辦理</td>
+      </tr><tr>
+        <td><b>2026/02/20（週五）</b><div class="muted" style="margin-top:6px">剩 11 天</div></td>
+        <td>每月 20 號印健保收據<div class="muted" style="margin-top:6px">固定例行（請依校內流程印製/歸檔）</div></td>
+        <td><span class="chip"><span class="dotmini"></span>每月必做</span></td>
+        <td class="muted">依期程辦理</td>
+      </tr><tr>
+        <td><b>2026/02/23（週一）</b><div class="muted" style="margin-top:6px">剩 14 天</div></td>
+        <td>檢查測試 2026 年秋季班單獨招收外國學生／僑生及港澳學生的招生系統<div class="muted" style="margin-top:6px">請於 2/23 前完成測試</div></td>
+        <td><span class="chip"><span class="dotmini"></span>系統</span></td>
+        <td class="muted">依期程辦理</td>
+      </tr><tr>
+        <td><b>2026/03/05（週四）</b><div class="muted" style="margin-top:6px">剩 24 天</div></td>
+        <td>每月給丁家苗：外交部臺灣獎學金（至 2026/06）<div class="muted" style="margin-top:6px">如有固定請款/核銷日請將 day 改成實際日期</div></td>
+        <td><span class="chip"><span class="dotok"></span>獎學金（每月）</span></td>
+        <td class="muted">依期程辦理</td>
+      </tr><tr>
+        <td><b>2026/03/06（週五）</b><div class="muted" style="margin-top:6px">剩 25 天</div></td>
+        <td>回覆審查結果：115 學年度「個人申請」報名學生之備審資料<div class="muted" style="margin-top:6px">惠復審查結果</div></td>
+        <td><span class="chip"><span class="dotok"></span>招生/審查</span></td>
+        <td class="muted">依期程辦理</td>
+      </tr><tr>
+        <td><b>2026/03/12（週四）</b><div class="muted" style="margin-top:6px">剩 31 天</div></td>
+        <td>送出：115 學年度大學校院招收大陸地區人民來臺就學招生計畫申請<div class="muted" style="margin-top:6px">期限前完成公文/附件</div></td>
+        <td><span class="chip"><span class="dotok"></span>計畫申請</span></td>
+        <td class="muted">依期程辦理</td>
+      </tr><tr>
+        <td><b>2026/03/15（週日）</b><div class="muted" style="margin-top:6px">剩 34 天</div></td>
+        <td>回復：116 學年度四年制產學合作學士班申請開辦或續辦事<div class="muted" style="margin-top:6px">目前仍在公文內，需與組長討論</div></td>
+        <td><span class="chip"><span class="dotok"></span>產學合作</span></td>
+        <td class="muted">需先討論</td>
+      </tr><tr>
+        <td><b>2026/03/15（週日）</b><div class="muted" style="margin-top:6px">剩 34 天</div></td>
+        <td>送出：114-2 研究所僑生（含港澳）人數確認後申請「優秀僑生獎學金補助」<div class="muted" style="margin-top:6px">依說明確認人數後提出</div></td>
+        <td><span class="chip"><span class="dotok"></span>獎助學金</span></td>
+        <td class="muted">依期程辦理</td>
+      </tr><tr>
+        <td><b>2026/03/20（週五）</b><div class="muted" style="margin-top:6px">剩 39 天</div></td>
+        <td>每月 20 號印健保收據<div class="muted" style="margin-top:6px">固定例行（請依校內流程印製/歸檔）</div></td>
+        <td><span class="chip"><span class="dotok"></span>每月必做</span></td>
+        <td class="muted">依期程辦理</td>
+      </tr><tr>
+        <td><b>2026/03/20（週五）</b><div class="muted" style="margin-top:6px">剩 39 天</div></td>
+        <td>送出：114-2 僑生學業輔導實施計畫（函送教育部）<div class="muted" style="margin-top:6px">符合規定且有意申請補助者</div></td>
+        <td><span class="chip"><span class="dotok"></span>計畫補助</span></td>
+        <td class="muted">依期程辦理</td>
+      </tr><tr>
+        <td><b>2026/04/05（週日）</b><div class="muted" style="margin-top:6px">剩 55 天</div></td>
+        <td>每月給丁家苗：外交部臺灣獎學金（至 2026/06）<div class="muted" style="margin-top:6px">如有固定請款/核銷日請將 day 改成實際日期</div></td>
+        <td><span class="chip"><span class="dotok"></span>獎學金（每月）</span></td>
+        <td class="muted">依期程辦理</td>
+      </tr><tr>
+        <td><b>2026/04/20（週一）</b><div class="muted" style="margin-top:6px">剩 70 天</div></td>
+        <td>每月 20 號印健保收據<div class="muted" style="margin-top:6px">固定例行（請依校內流程印製/歸檔）</div></td>
+        <td><span class="chip"><span class="dotok"></span>每月必做</span></td>
+        <td class="muted">依期程辦理</td>
+      </tr><tr>
+        <td><b>2026/04/30（週四）</b><div class="muted" style="margin-top:6px">剩 80 天</div></td>
+        <td>送出：114 學年度第 2 學期清寒僑生助學金<div class="muted" style="margin-top:6px">4/30 前送出</div></td>
+        <td><span class="chip"><span class="dotok"></span>獎助學金</span></td>
+        <td class="muted">依期程辦理</td>
+      </tr><tr>
+        <td><b>2026/05/05（週二）</b><div class="muted" style="margin-top:6px">剩 85 天</div></td>
+        <td>每月給丁家苗：外交部臺灣獎學金（至 2026/06）<div class="muted" style="margin-top:6px">如有固定請款/核銷日請將 day 改成實際日期</div></td>
+        <td><span class="chip"><span class="dotok"></span>獎學金（每月）</span></td>
+        <td class="muted">依期程辦理</td>
+      </tr><tr>
+        <td><b>2026/05/20（週三）</b><div class="muted" style="margin-top:6px">剩 100 天</div></td>
+        <td>每月 20 號印健保收據<div class="muted" style="margin-top:6px">固定例行（請依校內流程印製/歸檔）</div></td>
+        <td><span class="chip"><span class="dotok"></span>每月必做</span></td>
+        <td class="muted">依期程辦理</td>
+      </tr><tr>
+        <td><b>2026/06/05（週五）</b><div class="muted" style="margin-top:6px">剩 116 天</div></td>
+        <td>每月給丁家苗：外交部臺灣獎學金（至 2026/06）<div class="muted" style="margin-top:6px">如有固定請款/核銷日請將 day 改成實際日期</div></td>
+        <td><span class="chip"><span class="dotok"></span>獎學金（每月）</span></td>
+        <td class="muted">依期程辦理</td>
+      </tr><tr>
+        <td><b>2026/06/15（週一）</b><div class="muted" style="margin-top:6px">剩 126 天</div></td>
+        <td>送出：115 年上半年（1–6 月）四年制產學合作學士班在學僑生工讀金及學習扶助金<div class="muted" style="margin-top:6px">6/15 前送出</div></td>
+        <td><span class="chip"><span class="dotok"></span>工讀/扶助</span></td>
+        <td class="muted">依期程辦理</td>
+      </tr><tr>
+        <td><b>2026/06/15（週一）</b><div class="muted" style="margin-top:6px">剩 126 天</div></td>
+        <td>送出：115 年上半年（1–6 月）大專校院在學僑生工讀金及學習扶助金（含產攜、臺師大僑先部、華僑高中）<div class="muted" style="margin-top:6px">6/15 前送出</div></td>
+        <td><span class="chip"><span class="dotok"></span>工讀/扶助</span></td>
+        <td class="muted">依期程辦理</td>
+      </tr><tr>
+        <td><b>2026/06/20（週六）</b><div class="muted" style="margin-top:6px">剩 131 天</div></td>
+        <td>每月 20 號印健保收據<div class="muted" style="margin-top:6px">固定例行（請依校內流程印製/歸檔）</div></td>
+        <td><span class="chip"><span class="dotok"></span>每月必做</span></td>
+        <td class="muted">依期程辦理</td>
+      </tr><tr>
+        <td><b>2026/06/30（週二）</b><div class="muted" style="margin-top:6px">剩 141 天</div></td>
+        <td>健保退費：彙整申請學生並上簽呈辦理退費<div class="muted" style="margin-top:6px">每學期末必做：有申請者才辦；注意附件與核銷流程</div></td>
+        <td><span class="chip"><span class="dotok"></span>每學期末</span></td>
+        <td class="muted">依期程辦理</td>
+      </tr></tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<script>
+  /* ===== Utility binders (works even after full-page hydrate) ===== */
+  function bindStaticButtons(){
+    const printBtn = document.getElementById('printBtn');
+    const copyBtn = document.getElementById('copyBtn');
+
+    printBtn?.addEventListener('click', ()=> window.print());
+
+    copyBtn?.addEventListener('click', async ()=>{
+      try{
+        await navigator.clipboard.writeText(location.href);
+        alert('已複製連結！');
+      }catch(e){
+        alert('複製失敗：你的瀏覽器可能不支援。');
+      }
+    });
+
+    document.querySelectorAll('.nav a').forEach(a=>{
+      a.addEventListener('click', e=>{
+        if(document.body.classList.contains('is-editing')) return;
+        const id = a.getAttribute('href');
+        const el = document.querySelector(id);
+        if(!el) return;
+        e.preventDefault();
+        el.scrollIntoView({behavior:'smooth', block:'start'});
+        history.replaceState(null,'',id);
+      });
+    });
+  }
+
+  /* ===== Full-page edit (local only) ===== */
+  const EDIT_KEY = 'handover_fullpage_edits_v2';
+  const root = document.getElementById('editableRoot');
+
+  function hydrateFullPageEdits(){
+    const saved = localStorage.getItem(EDIT_KEY);
+    if(saved){
+      root.innerHTML = saved;
+    }
+  }
+
+  let saveTimer = null;
+  function scheduleSave(){
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(()=>{
+      localStorage.setItem(EDIT_KEY, root.innerHTML);
+    }, 250);
+  }
+
+  // ✅ 修好：編輯模式會擋其他按鈕/連結，但「允許」這些按鈕可點
+  function blockClicks(e){
+    if(!document.body.classList.contains('is-editing')) return;
+
+    const allowed = e.target.closest('#editBtn, #clearBtn, #copyBtn, #printBtn');
+    if(allowed) return;
+
+    const a = e.target.closest('a');
+    const btn = e.target.closest('button');
+
+    if(a || btn){
+      e.preventDefault();
+      e.stopPropagation();
+    }
+  }
+
+  function setEditMode(on){
+    document.body.classList.toggle('is-editing', on);
+
+    const editBtn = document.getElementById('editBtn');
+    editBtn.textContent = on ? '關閉編輯模式' : '開啟編輯模式';
+
+    root.contentEditable = on ? 'true' : 'false';
+    root.spellcheck = false;
+
+    if(on){
+      root.addEventListener('input', scheduleSave);
+      root.addEventListener('click', blockClicks, true);
+    }else{
+      root.removeEventListener('input', scheduleSave);
+      root.removeEventListener('click', blockClicks, true);
+      localStorage.setItem(EDIT_KEY, root.innerHTML);
+    }
+  }
+
+  function bindEditButtons(){
+    const editBtn = document.getElementById('editBtn');
+    const clearBtn = document.getElementById('clearBtn');
+
+    editBtn?.addEventListener('click', ()=>{
+      const on = !document.body.classList.contains('is-editing');
+      setEditMode(on);
+    });
+
+    clearBtn?.addEventListener('click', ()=>{
+      if(confirm('要清除本機所有修改嗎？（不影響 GitHub 原始碼）')){
+        localStorage.removeItem(EDIT_KEY);
+        location.reload();
+      }
+    });
+  }
+
+  /* ===== Calendar generation ===== */
+  const TZ = 'Asia/Taipei';
+  const RANGE_START = '2026-02-01';
+  const RANGE_END   = '2026-06-30';
+
+  const fixedEvents = [
+    { date:'2026-02-23', type:'系統', title:'檢查測試 2026 年秋季班單獨招收外國學生／僑生及港澳學生的招生系統', note:'請於 2/23 前完成測試' },
+    { date:'2026-03-06', type:'招生/審查', title:'回覆審查結果：115 學年度「個人申請」報名學生之備審資料', note:'惠復審查結果' },
+    { date:'2026-03-12', type:'計畫申請', title:'送出：115 學年度大學校院招收大陸地區人民來臺就學招生計畫申請', note:'期限前完成公文/附件' },
+    { date:'2026-03-15', type:'產學合作', title:'回復：116 學年度四年制產學合作學士班申請開辦或續辦事', note:'目前仍在公文內，需與組長討論' },
+    { date:'2026-03-15', type:'獎助學金', title:'送出：114-2 研究所僑生（含港澳）人數確認後申請「優秀僑生獎學金補助」', note:'依說明確認人數後提出' },
+    { date:'2026-03-20', type:'計畫補助', title:'送出：114-2 僑生學業輔導實施計畫（函送教育部）', note:'符合規定且有意申請補助者' },
+    { date:'2026-04-30', type:'獎助學金', title:'送出：114 學年度第 2 學期清寒僑生助學金', note:'4/30 前送出' },
+    { date:'2026-06-15', type:'工讀/扶助', title:'送出：115 年上半年（1–6 月）四年制產學合作學士班在學僑生工讀金及學習扶助金', note:'6/15 前送出' },
+    { date:'2026-06-15', type:'工讀/扶助', title:'送出：115 年上半年（1–6 月）大專校院在學僑生工讀金及學習扶助金（含產攜、臺師大僑先部、華僑高中）', note:'6/15 前送出' }
+  ];
+
+  const recurringRules = [
+    { kind:'monthlyOnDay', day:20, from:'2026-02-01', to:'2026-06-30',
+      type:'每月必做', title:'每月 20 號印健保收據', note:'固定例行（請依校內流程印製/歸檔）' },
+    { kind:'monthlyOnDay', day:5, from:'2026-02-01', to:'2026-06-30',
+      type:'獎學金（每月）', title:'每月給丁家苗：外交部臺灣獎學金（至 2026/06）', note:'如有固定請款/核銷日請將 day 改成實際日期' }
+  ];
+
+  const semesterMustDo = [
+    { date:'2026-02-16', type:'每學期必做', title:'向系所索取訪視資料', note:'每學期必做：請與各系所窗口確認提供格式/期限' }
+  ];
+
+  const semesterEndMustDo = [
+    { date:'2026-06-30', type:'每學期末', title:'健保退費：彙整申請學生並上簽呈辦理退費', note:'每學期末必做：有申請者才辦；注意附件與核銷流程' }
+  ];
+
+  function parseYMD(s){ const [y,m,d]=s.split('-').map(Number); return {y,m,d}; }
+  function ymdToUTCDate(s){
+    const {y,m,d}=parseYMD(s);
+    return new Date(Date.UTC(y, m-1, d, 12, 0, 0));
+  }
+  function fmtDateYMD(dateStr){
+    const {y,m,d}=parseYMD(dateStr);
+    return `${y}/${String(m).padStart(2,'0')}/${String(d).padStart(2,'0')}`;
+  }
+  function weekdayZh(dateStr){
+    const dt = ymdToUTCDate(dateStr);
+    return new Intl.DateTimeFormat('zh-TW', { timeZone: TZ, weekday:'short' }).format(dt);
+  }
+  function clampRange(dateStr){
+    return dateStr >= RANGE_START && dateStr <= RANGE_END;
+  }
+  function daysLeft(dateStr){
+    const target = ymdToUTCDate(dateStr);
+    const now = new Date();
+    const parts = new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year:'numeric', month:'2-digit', day:'2-digit' }).formatToParts(now);
+    const yy = Number(parts.find(p=>p.type==='year').value);
+    const mm = Number(parts.find(p=>p.type==='month').value);
+    const dd = Number(parts.find(p=>p.type==='day').value);
+    const today = new Date(Date.UTC(yy, mm-1, dd, 12, 0, 0));
+    return Math.round((target - today)/(1000*60*60*24));
+  }
+  function dotClass(diff){
+    if(diff < 0) return 'dotdanger';
+    if(diff <= 14) return 'dotmini';
+    return 'dotok';
+  }
+  function generateMonthlyOnDay(rule){
+    const out = [];
+    const start = parseYMD(rule.from);
+    const end   = parseYMD(rule.to);
+    let y = start.y, m = start.m;
+    while (y < end.y || (y === end.y && m <= end.m)) {
+      const date = `${y}-${String(m).padStart(2,'0')}-${String(rule.day).padStart(2,'0')}`;
+      if (clampRange(date)) out.push({ date, type: rule.type, title: rule.title, note: rule.note });
+      m += 1;
+      if (m === 13) { m = 1; y += 1; }
+    }
+    return out;
+  }
+  function buildEvents(){
+    const generated = [];
+    recurringRules.forEach(r=>{
+      if(r.kind === 'monthlyOnDay') generated.push(...generateMonthlyOnDay(r));
+    });
+    return [...fixedEvents, ...semesterMustDo, ...semesterEndMustDo, ...generated];
+  }
+
+  function renderCalendar(){
+    const tbody = document.getElementById('calBody');
+    const summary = document.getElementById('calSummary');
+    if(!tbody || !summary) return;
+
+    const events = buildEvents()
+      .filter(e => clampRange(e.date))
+      .sort((a,b)=> a.date.localeCompare(b.date) || a.type.localeCompare(b.type));
+
+    tbody.innerHTML = '';
+    const byMonth = new Map();
+
+    events.forEach(ev=>{
+      const key = ev.date.slice(0,7);
+      if(!byMonth.has(key)) byMonth.set(key, []);
+      byMonth.get(key).push(ev);
+    });
+
+    events.forEach(ev=>{
+      const diff = daysLeft(ev.date);
+      const wd = weekdayZh(ev.date);
+      const dateLabel = `${fmtDateYMD(ev.date)}（${wd}）`;
+      const status = diff < 0 ? `已過期 ${Math.abs(diff)} 天` : (diff === 0 ? '今天' : `剩 ${diff} 天`);
+      const note = (ev.note || '').trim();
+      const needsDiscuss = note.includes('討論');
+
+      const tr = document.createElement('tr');
+      tr.innerHTML = `
+        <td><b>${dateLabel}</b><div class="muted" style="margin-top:6px">${status}</div></td>
+        <td>${ev.title}${note ? `<div class="muted" style="margin-top:6px">${note}</div>` : ''}</td>
+        <td><span class="chip"><span class="${dotClass(diff)}"></span>${ev.type}</span></td>
+        <td class="muted">${diff < 0 ? '請確認是否仍需補送/備查' : (needsDiscuss ? '需先討論' : '依期程辦理')}</td>
+      `;
+      tbody.appendChild(tr);
+    });
+
+    summary.innerHTML = '';
+    [...byMonth.entries()].forEach(([ym, list])=>{
+      const [y,m]=ym.split('-');
+      const card = document.createElement('div');
+      card.className='mini';
+      card.innerHTML = `
+        <h4>${y} 年 ${Number(m)} 月（${list.length} 項）</h4>
+        <ul>${list.map(e=>`<li><b>${fmtDateYMD(e.date)}（${weekdayZh(e.date)}）</b>：${e.title}</li>`).join('')}</ul>
+      `;
+      summary.appendChild(card);
+    });
+  }
+
+  /* ===== Init ===== */
+  hydrateFullPageEdits();      // 先套本機修改
+  bindStaticButtons();         // 再綁定按鈕
+  bindEditButtons();           // 綁定編輯按鈕
+  renderCalendar();            // 生成行事曆（若你把行事曆區塊刪掉就不會跑）
+
+  // 進頁面預設：非編輯模式
+  setEditMode(false);
+</script>
+
+
+
+
+                <script>// Write JavaScript here</script>
+            
+        
+    </body>
